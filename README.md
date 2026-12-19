@@ -1,26 +1,18 @@
-# Hi I'm Arnav 👋
+# Arnav Logani
 
-I have a passion for turning ambiguous, real-world problems into Data & AI solutions.
+Forward Deployed Engineer Intern @ Echos · B.S.M. Finance + B.S. Economics @ Tulane
 
-**Currently:** learning Palantir Foundry, building applied AI projects, and looking for Summer 2027 Application/Deployment internships.
+I build Palantir Foundry apps that turn messy public data into decisions.
 
-**Tech:** Python · SQL · Palantir Foundry
+## Featured: [Gap Map](https://github.com/arnavlogani/gap-map) · [panrelief.com/gap-map](https://panrelief.com/gap-map)
 
-📫 [LinkedIn](https://linkedin.com/in/arnavlogani) · alogani@tulane.edu
+Ranks all 175 Long Island ZIP code areas by food need and routes donors to pantries that can use what they have. Its first directed drive took **300 lbs of food** to a town **4.5x more food insecure** than the one next door.
 
+## Now
 
+- FDE intern at Echos, building Foundry apps alongside senior FDEs
+- Looking for Summer 2027 Forward Deployed / Deployment roles
 
-<!--
-**arnavlogani/arnavlogani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Stack:** Palantir Foundry (Pipeline Builder, Ontology, Workshop, AIP) · Python (pandas, GeoPandas) · SQL
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://linkedin.com/in/arnavlogani) · alogani@tulane.edu
